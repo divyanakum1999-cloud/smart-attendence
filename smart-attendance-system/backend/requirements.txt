@@ -1,0 +1,11 @@
+FastAPI
+SQLAlchemy
+alembic
+onnxruntime
+uvicorn
+pydantic
+python-jose
+passlib
+httpx
+pytest
+pytest-asyncio
